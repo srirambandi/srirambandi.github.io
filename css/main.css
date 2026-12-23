@@ -65,7 +65,10 @@ a:visited { color: #205caa; }
   line-height: 56px;
 }
 
-.site-nav .menu-icon { display: none; }
+.feed { float: left; margin: 11px 10px 0 0; line-height: 1; }
+.feed img { display: block; }
+a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.excerpt { max-width: 42em; margin-top: 4px; color: #444; }
 
 .site-nav .page-link {
   margin-left: 20px;
@@ -370,44 +373,8 @@ a:visited { color: #205caa; }
 
   .wrap { padding: 0 12px; }
 
-  .site-nav {
-    position: fixed;
-    z-index: 10;
-    top: 14px; right: 8px;
-    background-color: white;
-    -webkit-border-radius: 5px;
-    -moz-border-radius: 5px;
-    border-radius: 5px;
-    border: 1px solid #e8e8e8;
-  }
-
-  .site-nav .menu-icon {
-    display: block;
-    font-size: 24px;
-    color: #505050;
-    float: right;
-    width: 36px;
-    text-align: center;
-    line-height: 36px;
-  }
-
-  .site-nav .menu-icon svg { width: 18px; height: 16px; }
-
-  .site-nav .trigger {
-    clear: both;
-    margin-bottom: 5px;
-    display: none;
-  }
-
-  .site-nav:hover .trigger { display: block; }
-
-  .site-nav .page-link {
-    display: block;
-    text-align: right;
-    line-height: 1.25;
-    padding: 5px 10px;
-    margin: 0;
-  }
+  .site-title, .site-title:hover, .site-title:visited { font-size: clamp(17px, 5.7vw, 24px); }
+  .site-nav .page-link { margin-left: 6px; }
 
   .post-header h1 { font-size: 36px; }
   .post-content h2 { font-size: 28px; }

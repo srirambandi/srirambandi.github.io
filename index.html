@@ -1,18 +1,14 @@
 ---
 layout: default
 ---
-
 <div class="home">
-
   <ul class="posts">
     {% for post in site.posts %}
       <li>
-        <span class="post-date">{{ post.date | date: "%b %-d, %Y" }}</span>
-        <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        <br>
-        {{ post.excerpt }}
+        <time class="post-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+        <a class="post-link" href="{{ post.external_url | default: post.url | relative_url }}">{{ post.title | escape }}</a>
+        <div class="excerpt">{{ post.excerpt }}</div>
       </li>
     {% endfor %}
   </ul>
-
 </div>

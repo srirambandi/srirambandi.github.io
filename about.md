@@ -4,8 +4,8 @@ title: About
 permalink: /about/
 ---
 
-I am **Sri Ram Bandi**, an Undergraduate student at Indian Institute of Technology, Delhi. I will share my work and thoughts on Science and stuff here.
+I’m **Sri Rama Bandi**. I write about reinforcement learning, software and science.
 
-For doubts, you can email me at <mailto:{{site.email}}> or comment your questions on posts.
+I studied at IIT Delhi and worked on [Multiturn General]({{ '/multiturn/' | relative_url }}) for my master’s project at UMass Amherst.
 
-*Enjoy Science!*
+You can [email me](mailto:{{ site.email }}) or find me on [GitHub](https://github.com/{{ site.github_username }}).
